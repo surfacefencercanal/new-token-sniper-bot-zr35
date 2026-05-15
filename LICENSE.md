@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with rare new token sniper bot | sandwich-attack-execution + trailing-stop, the #1 new token sniper bot. Includes sandwich-attack-execution and trailing-stop
 
 
 
